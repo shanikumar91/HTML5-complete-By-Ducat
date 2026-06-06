@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 2</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Student Details</legend>
+            <div>
+            <label for="no">Mobile No :</label>
+            <input type="text" size="2" value="+91" readonly>
+            <input type="number" name="phone no" id="no">
+            </div>
+            <br>
+            <div>
+                <label for="select">Choose One :</label>
+                <select name="" id="select">
+                    <option >Select one course</option>
+                    <option value="react">React Dev</option>
+                    <option value="angular">Angular js</option>
+                    <option value="web dev">web Development</option>
+                    <option value="graphic">Graphic Designing</option>
+                    <option value="testing">Software Testing</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="dat">Date of birth :</label>
+                <input type="date" name="DOB" id="dat" min="2000-01-01" max="2030-12-31">
+            </div>
+            <br>
+            <div>
+                <label for="one">Choose One :</label>
+                <select name="skill" id="one">
+                    <optgroup label="frontend">
+                        <option >Select one skill</option>
+                    <option value="html & css">HTMl & CSS</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="react">React js</option>
+                    <option value="angular">Angular js</option>
+                    </optgroup>
+
+                    <optgroup label="Backend">
+                        <option value="">Spring Boot</option>
+                        <option value="">Python Django</option>
+                        <option value="">MongoDb & Express js</option>
+                    </optgroup>
+                    <optgroup label="Database">
+                        <option value="">MySql</option>
+                        <option value="">MongoDb</option>
+                    </optgroup>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="s1">Search here :</label>
+                <input type="search" id="s1">
+            </div>
+            <br>
+            
+            <div>
+                <input type="file" multiple>
+            </div>
+            <br>
+            <div>
+                <input type="image" src="mango.jpg">
+            </div>
+            <br>
+            <div>
+            <label for="feed">Feedback :</label>
+            <br>
+            <textarea name="" id="feed" rows="8" cols="40">Describe yourself in 50 words</textarea>
+            </div>
+            <br>
+            <div>
+                <input type="submit" >
+                <input type="reset" >
+            </div>
+            
+        </fieldset>
+    </form>
+</body>
+</html>

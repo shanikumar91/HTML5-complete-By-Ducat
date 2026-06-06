@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form 1</title>
+</head>
+<body>
+    <h2><i>Introduction to form in html</i></h2>
+    <form>
+        <fieldset>
+            <legend>Student Details</legend>
+        <div>
+        <label for="name">UserName :</label>
+        <input type="text" name="user" id="name" placeholder="Enter user name" maxlength="15" required>
+        </div>
+        <br>
+        <div>
+            <label for="pass">Password :</label>
+            <input type="password" name="password" id="pass" title="type password" placeholder="Enter password">
+        </div>
+        <br>
+        <div>
+        <label for="mail">Email :</label>
+        <input type="email" name="email" id="mail" placeholder="Enter email" required>
+        </div>
+        <br>
+        <div>
+            <label for="ph">Phone no :</label>
+            <input type="number" name="Number" id="ph" placeholder="Enter phone number">
+        </div>
+        <br>
+        <label >Select your gender :</label>
+        <br>
+        <div>
+            <input type="radio" name="gender" id="gen1" value="male">
+            <label for="gen1">male</label>
+            <input type="radio" name="gender" id="gen2" value="female">
+            <label for="gen2">female</label>
+            <input type="radio" name="gender" id="gen3" value="other">
+            <label for="gen3">other</label>
+        </div>
+        <br><label >Skills</label>
+        <br>
+        <div><input type="checkbox" name="skill" id="web" value="Web">
+        <label for="web">Web Development</label>
+        </div>
+        <div><input type="checkbox" name="skill" id="java" value="java">
+        <label for="java">Java Spring Boot</label>
+        </div>
+        <div>
+        <input type="checkbox" name="skill" id="py" value="python">
+        <label for="py">Python full Stack</label>
+        </div>
+        <div>
+        <input type="checkbox" name="skill" id="devops" value="devops">
+        <label for="devops">DevOps</label>
+        </div>
+        <br>
+        <input type="submit" value="Register here">
+        </fieldset>
+    </form>
+</body>
+</html>
